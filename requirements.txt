@@ -1,0 +1,10 @@
+
+opencv-python
+ultralytics
+numpy
+customtkinter
+pycaw
+Pillow
+comtypes
+pywin32
+av
